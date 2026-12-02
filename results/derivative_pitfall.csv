@@ -1,0 +1,5 @@
+derivative,r2_amo_train,r2_amo_test,amo_damping_per_year,one_year_amo_rmse_on_real_data
+"Savitzky-Golay derivative, raw data",0.001,-0.153,0.002,0.188
+"Savitzky-Golay derivative, wavelet-denoised data",-0.004,-0.617,-0.003,0.188
+"Forward difference, wavelet-denoised data",0.026,-0.738,-0.036,0.185
+"Forward difference, raw data (used here)",0.141,0.097,-0.280,0.178

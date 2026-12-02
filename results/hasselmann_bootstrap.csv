@@ -1,0 +1,5 @@
+parameter,estimate,ci_2.5,ci_97.5
+NAO self-damping a,-0.9014,-1.0410,-0.7468
+NAO -> AMO forcing c,0.0045,-0.0207,0.0224
+AMO damping -1/tau,-0.2730,-0.4258,-0.2193
+AMO time scale tau (years),3.6635,2.3486,4.5591

@@ -1,0 +1,6 @@
+model,r2_nao_train,r2_amo_train,r2_nao_test,r2_amo_test
+Linear coupled (OLS),0.438,0.141,0.498,0.097
+Hasselmann stochastic model,0.438,0.141,0.498,0.097
+"SINDy, full quadratic library (no sparsity)",0.451,0.170,0.522,0.001
+"SINDy, CV-selected threshold (0.2)",0.449,0.141,0.518,0.096
+Neural drift (MLP),0.457,0.164,0.469,0.022

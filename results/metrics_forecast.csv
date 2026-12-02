@@ -1,0 +1,29 @@
+model,horizon_years,rmse_nao,rmse_amo
+Climatology (x = 0),1,1.1564,0.2510
+Climatology (x = 0),2,1.1749,0.2541
+Climatology (x = 0),5,1.1791,0.2549
+Climatology (x = 0),10,1.2053,0.2775
+Persistence (x stays the same),1,1.6313,0.1883
+Persistence (x stays the same),2,1.7315,0.1900
+Persistence (x stays the same),5,1.4601,0.2127
+Persistence (x stays the same),10,1.8528,0.2596
+Linear coupled (OLS),1,1.1556,0.1780
+Linear coupled (OLS),2,1.1747,0.1894
+Linear coupled (OLS),5,1.1790,0.2324
+Linear coupled (OLS),10,1.2052,0.2746
+Hasselmann stochastic model,1,1.1559,0.1780
+Hasselmann stochastic model,2,1.1754,0.1894
+Hasselmann stochastic model,5,1.1791,0.2324
+Hasselmann stochastic model,10,1.2053,0.2746
+"SINDy, full quadratic library (no sparsity)",1,1.1271,0.1872
+"SINDy, full quadratic library (no sparsity)",2,1.1700,0.1965
+"SINDy, full quadratic library (no sparsity)",5,1.1790,0.2362
+"SINDy, full quadratic library (no sparsity)",10,1.2050,0.2756
+"SINDy, CV-selected threshold (0.2)",1,1.1317,0.1781
+"SINDy, CV-selected threshold (0.2)",2,1.1713,0.1897
+"SINDy, CV-selected threshold (0.2)",5,1.1786,0.2327
+"SINDy, CV-selected threshold (0.2)",10,1.2053,0.2746
+Neural drift (MLP),1,1.1881,0.1853
+Neural drift (MLP),2,1.2541,0.1915
+Neural drift (MLP),5,1.2468,0.2393
+Neural drift (MLP),10,1.2734,0.2890
